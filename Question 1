@@ -1,0 +1,8 @@
+Question 1 
+
+
+Test 1 - Le Pokemon 1 a une meilleure attaque que le Pokemon 2 (Pokemon 1 Gagne) -> True
+Test 2 - Le Pokemon 1 a une attaque mois bonne que le Pokemon 2 (Pokemon 2 Gagne) ->  False
+Test 3 - Le Pokemon 1 et 2 ont le meme attaque mais le Pokemon 1 a une meilleure defense (Pokemon 1 Gagne)-> True
+Test 4 - Le Pokemon 1 et 2 ont le meme attaque mais le Pokemon 1 a une defense moins bonne (Pokemon 2 Gagne) -> False
+Test 5 - Le Pokemon 1 et 2 ont le meme attaque et meme defense (Pokemon 1 Gagne) -> True (C'est lui qui appelle le methode estVainqueurContre)
